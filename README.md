@@ -1,5 +1,8 @@
 # Atlas: The Forgotten World
 
+Game can be played at the following link.
+https://cosc360.otago.ac.nz/games/2025/AtlasTheForgottenWorld
+
 By:
 - Ari Zou: Programmer, UI, Storyline
 - James Liu: Programmer, Sound, Art
