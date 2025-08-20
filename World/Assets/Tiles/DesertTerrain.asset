@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb8746541ec7e64d96107363dc7a2b8, type: 3}
+  m_Name: DesertTerrain
+  m_EditorClassIdentifier: 
+  m_DefaultSprite: {fileID: -852121072, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+  m_DefaultGameObject: {fileID: 0}
+  m_DefaultColliderType: 0
+  m_TilingRules:
+  - m_Id: 2
+    m_Sprites:
+    - {fileID: -852121072, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -852121072, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -16463308, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -218473655, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: 926476410, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: 2133420616, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: 1452985170, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -651388898, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -1981170760, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -1561748275, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: 351802691, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: 332458973, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -467953815, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -852121072, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    - {fileID: -155782527, guid: d2f011c98bbfc49269de305149999b28, type: 3}
+    m_GameObject: {fileID: 0}
+    m_MinAnimationSpeed: 1
+    m_MaxAnimationSpeed: 1
+    m_PerlinScale: 0.48
+    m_Output: 1
+    m_ColliderType: 0
+    m_RandomTransform: 2
+    m_Neighbors: 
+    m_NeighborPositions: []
+    m_RuleTransform: 0
+  customField: 0
