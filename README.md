@@ -13,6 +13,11 @@ Atlas is a top-down puzzle exploration game with a focus on collection and craft
 
 The player begins with no ability to carry items, and must first seek a way of expanding their available inventory. From there they will need to solve the puzzles to repair the first tool, the pickaxe.
 
+## Development  
+
+Game was developed in a small team as part of a 6 week introductory game design paper at University of Otago.   
+All members of the team were new to game design and implementation, being new to the Unity Engine also.   
+
 ## Controls:
 - WASD to move.
 - E to interact.
